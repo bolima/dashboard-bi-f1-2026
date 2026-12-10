@@ -1,0 +1,26 @@
+id,name,firstName,lastName,fullName,abbreviation,permanentNumber,dateOfBirth,placeOfBirth,nationality,bestChampionshipPosition,totalRaceEntries,totalRaceStarts,totalRaceWins,totalPodiums,totalPolePositions,totalFastestLaps,totalPoints
+alexander-albon,Alexander Albon,Alexander,Albon,Alexander Philippe Albon Ansusinha,ALB,23.0,1996-03-23,London,Thailand,7.0,152,149,0,2,0,1,318.0
+kimi-antonelli,Kimi Antonelli,Kimi,Antonelli,Andrea Kimi Antonelli,ANT,12.0,2006-08-25,Bologna,Italy,1.0,47,47,10,21,7,12,592.0
+arvid-lindblad,Arvid Lindblad,Arvid,Lindblad,Arvid Anand Olof Lindblad,LIN,41.0,2007-08-08,Virginia Water,United Kingdom,11.0,23,22,0,0,0,0,38.0
+carlos-sainz-jr,Carlos Sainz Jr.,Carlos,Sainz Jr.,Carlos Sainz Vázquez de Castro,SAI,55.0,1994-09-01,Madrid,Spain,5.0,255,252,4,29,6,4,1347.5
+charles-leclerc,Charles Leclerc,Charles,Leclerc,Charles Marc Hervé Perceval Leclerc,LEC,16.0,1997-10-16,Monte Carlo,Monaco,2.0,196,194,9,56,27,15,1934.0
+esteban-ocon,Esteban Ocon,Esteban,Ocon,Esteban José Jean-Pierre Ocon-Khelfane,OCO,31.0,1996-09-17,Évreux,France,8.0,198,198,1,4,0,1,490.0
+fernando-alonso,Fernando Alonso,Fernando,Alonso,Fernando Alonso Díaz,ALO,14.0,1981-07-29,Oviedo,Spain,1.0,451,449,32,106,22,26,2400.0
+franco-colapinto,Franco Colapinto,Franco,Colapinto,Franco Alejandro Colapinto,COL,43.0,2003-05-27,Pilar,Argentina,12.0,50,49,0,0,0,0,40.0
+gabriel-bortoleto,Gabriel Bortoleto,Gabriel,Bortoleto,Gabriel Lourenzo Bortoleto Oliveira,BOR,5.0,2004-10-14,Osasco,Brazil,14.0,47,46,0,0,0,0,34.0
+george-russell,George Russell,George,Russell,George William Russell,RUS,63.0,1998-02-15,King's Lynn,United Kingdom,3.0,175,175,8,33,13,13,1327.0
+isack-hadjar,Isack Hadjar,Isack,Hadjar,Isack Alexandre Hadjar,HAD,6.0,2004-09-28,Paris,France,8.0,44,44,0,4,1,0,181.0
+lance-stroll,Lance Stroll,Lance,Stroll,Lance Strulovitch,STR,18.0,1998-10-29,Montreal,Canada,10.0,215,212,0,3,1,0,325.0
+lando-norris,Lando Norris,Lando,Norris,Lando Norris,NOR,4.0,1999-11-13,Bristol,United Kingdom,1.0,175,174,14,51,20,20,1714.0
+lewis-hamilton,Lewis Hamilton,Lewis,Hamilton,Lewis Carl Davidson Hamilton,HAM,44.0,1985-01-07,Stevenage,United Kingdom,1.0,403,403,106,209,105,70,5301.5
+liam-lawson,Liam Lawson,Liam,Lawson,Liam Jared Lawson,LAW,30.0,2002-02-11,Hastings,New Zealand,9.0,58,58,0,0,0,1,135.0
+max-verstappen,Max Verstappen,Max,Verstappen,Max Emilian Verstappen,VER,3.0,1997-09-30,Hasselt,Netherlands,1.0,256,256,76,141,51,39,3785.5
+nico-hulkenberg,Nico Hülkenberg,Nico,Hülkenberg,Nicolas Hülkenberg,HUL,27.0,1987-08-19,Emmerich am Rhein,Germany,7.0,277,272,0,1,1,2,636.0
+oliver-bearman,Oliver Bearman,Oliver,Bearman,Oliver James Bearman,BEA,87.0,2005-05-08,Havering,United Kingdom,13.0,50,50,0,0,0,0,72.0
+oscar-piastri,Oscar Piastri,Oscar,Piastri,Oscar Jack Piastri,PIA,81.0,2001-04-06,Melbourne,Australia,3.0,93,91,9,31,6,9,999.0
+pierre-gasly,Pierre Gasly,Pierre,Gasly,Pierre Jean-Jacques Gasly,GAS,10.0,1996-02-07,Rouen,France,7.0,201,200,1,5,1,3,512.0
+rafael-camara,Rafael Câmara,Rafael,Câmara,Rafael Chaves Câmara,CAM,50.0,2005-05-05,Recife,Brazil,25.0,4,4,0,0,0,0,0.0
+ryo-hirakawa,Ryō Hirakawa,Ryō,Hirakawa,Ryō Hirakawa,HIR,,1994-03-07,Kure,Japan,21.0,1,1,0,0,0,0,1.0
+sergio-perez,Sergio Pérez,Sergio,Pérez,Sergio Michel Pérez Mendoza,PER,11.0,1990-01-26,Guadalajara,Mexico,2.0,306,304,6,39,3,12,1638.0
+valtteri-bottas,Valtteri Bottas,Valtteri,Bottas,Valtteri Viktor Bottas,BOT,77.0,1989-08-28,Nastola,Finland,2.0,270,268,10,67,20,19,1797.0
+yuki-tsunoda,Yuki Tsunoda,Yuki,Tsunoda,Yuki Tsunoda,TSU,22.0,2000-05-11,Sagamihara,Japan,12.0,117,114,0,0,0,1,125.0

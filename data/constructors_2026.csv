@@ -1,0 +1,12 @@
+id,name,fullName,country,bestChampionshipPosition,totalChampionshipWins,totalRaceEntries,totalRaceStarts,totalRaceWins,totalPodiums,totalPolePositions,totalFastestLaps,totalPoints
+alpine,Alpine,Alpine F1 Team,France,4.0,0,137,137,1,6,1,1,624.0
+aston-martin,Aston Martin,Aston Martin,United Kingdom,5.0,0,143,142,0,9,0,3,602.0
+audi,Audi,Audi,Germany,8.0,0,23,23,0,0,0,0,29.0
+cadillac,Cadillac,Cadillac,United States of America,11.0,0,23,23,0,0,0,0,0.0
+haas,Haas,Haas F1 Team,United States of America,5.0,0,237,237,0,0,1,3,418.0
+mclaren,McLaren,McLaren Racing,United Kingdom,1.0,10,1021,1016,206,570,181,186,8592.5
+mercedes,Mercedes,Mercedes AMG F1,Germany,1.0,9,364,364,144,337,156,126,8895.5
+racing-bulls,Racing Bulls,Racing Bulls,Italy,5.0,0,47,47,0,1,0,1,208.0
+red-bull,Red Bull,Red Bull Racing,Austria,1.0,6,441,440,135,314,115,105,8773.0
+ferrari,Ferrari,Scuderia Ferrari,Italy,1.0,16,1147,1145,250,849,255,273,11576.0
+williams,Williams,Williams Grand Prix Engineering,United Kingdom,1.0,9,874,873,114,314,128,134,3790.0

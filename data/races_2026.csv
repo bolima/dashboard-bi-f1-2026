@@ -1,0 +1,24 @@
+raceId,year,round,date,time,grandPrixId,officialName,circuitId,circuitType,direction,courseLength,turns,laps,distance,scheduledLaps,scheduledDistance,sprintRaceDate,sprintRaceLaps,sprintRaceDistance
+1150,2026,1,2026-03-08,04:00,australia,Formula 1 Qatar Airways Australian Grand Prix 2026,melbourne,STREET,CLOCKWISE,5.278,14,58,306.124,,,,,
+1151,2026,2,2026-03-15,07:00,china,Formula 1 Heineken Chinese Grand Prix 2026,shanghai,RACE,CLOCKWISE,5.451,16,56,305.066,,,2026-03-14,19.0,103.379
+1152,2026,3,2026-03-29,05:00,japan,Formula 1 Aramco Japanese Grand Prix 2026,suzuka,RACE,CLOCKWISE,5.807,18,53,307.471,,,,,
+1153,2026,4,2026-05-03,17:00,miami,Formula 1 Crypto.com Miami Grand Prix 2026,miami,STREET,ANTI_CLOCKWISE,5.412,19,57,308.326,,,2026-05-02,19.0,102.67
+1154,2026,5,2026-05-24,20:00,canada,Formula 1 Lenovo Grand Prix du Canada 2026,montreal,STREET,CLOCKWISE,4.361,14,68,296.548,70.0,305.27,2026-05-23,23.0,100.303
+1155,2026,6,2026-06-07,13:00,monaco,Formula 1 Louis Vuitton Grand Prix de Monaco 2026,monaco,STREET,CLOCKWISE,3.337,19,78,260.286,,,,,
+1156,2026,7,2026-06-14,13:00,barcelona-catalunya,Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026,catalunya,RACE,CLOCKWISE,4.657,14,66,307.236,,,,,
+1157,2026,8,2026-06-28,13:00,austria,Formula 1 Lenovo Austrian Grand Prix 2026,spielberg,RACE,CLOCKWISE,4.326,10,71,307.018,,,,,
+1158,2026,9,2026-07-05,14:00,great-britain,Formula 1 Pirelli British Grand Prix 2026,silverstone,RACE,CLOCKWISE,5.891,18,52,306.198,,,2026-07-04,17.0,100.013
+1159,2026,10,2026-07-19,13:00,belgium,Formula 1 Moët & Chandon Belgian Grand Prix 2026,spa-francorchamps,RACE,CLOCKWISE,7.004,19,44,308.052,,,,,
+1160,2026,11,2026-07-26,13:00,hungary,Formula 1 AWS Hungarian Grand Prix 2026,hungaroring,RACE,CLOCKWISE,4.381,14,70,306.63,,,,,
+1161,2026,12,2026-08-23,13:00,netherlands,Formula 1 Heineken Dutch Grand Prix 2026,zandvoort,RACE,CLOCKWISE,4.259,14,72,306.587,,,2026-08-22,24.0,102.155
+1162,2026,13,2026-09-06,13:00,italy,Formula 1 Pirelli Gran Premio d'Italia 2026,monza,RACE,CLOCKWISE,5.793,11,53,306.72,,,,,
+1163,2026,14,2026-09-13,13:00,spain,Formula 1 TAG Heuer Gran Premio de España 2026,madring,STREET,CLOCKWISE,5.416,22,57,308.524,,,,,
+1164,2026,15,2026-09-26,11:00,azerbaijan,Formula 1 Qatar Airways Azerbaijan Grand Prix 2026,baku,STREET,ANTI_CLOCKWISE,6.003,20,51,306.049,,,,,
+1165,2026,16,2026-10-04,07:00,bahrain,Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026,sepang,RACE,CLOCKWISE,5.543,15,55,304.865,56.0,310.408,,,
+1166,2026,17,2026-10-11,12:00,singapore,Formula 1 Singapore Airlines Singapore Grand Prix 2026,marina-bay,STREET,ANTI_CLOCKWISE,4.927,19,62,305.337,,,2026-10-10,21.0,103.33
+1167,2026,18,2026-10-25,20:00,united-states,Formula 1 MSC Cruises United States Grand Prix 2026,austin,RACE,ANTI_CLOCKWISE,5.513,20,56,308.405,,,,,
+1168,2026,19,2026-11-01,20:00,mexico,Formula 1 Gran Premio de la Ciudad de México 2026,mexico-city,RACE,CLOCKWISE,4.304,17,71,305.354,,,,,
+1169,2026,20,2026-11-08,17:00,sao-paulo,Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026,interlagos,RACE,ANTI_CLOCKWISE,4.309,15,71,305.879,,,,,
+1170,2026,21,2026-11-22,04:00,las-vegas,Formula 1 Heineken Las Vegas Grand Prix 2026,las-vegas,STREET,ANTI_CLOCKWISE,6.201,17,50,309.958,,,,,
+1171,2026,22,2026-11-29,16:00,qatar,Formula 1 Qatar Airways Qatar Grand Prix 2026,lusail,RACE,CLOCKWISE,5.419,16,57,308.611,,,,,
+1172,2026,23,2026-12-06,13:00,abu-dhabi,Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026,yas-marina,RACE,ANTI_CLOCKWISE,5.281,16,58,306.183,,,,,

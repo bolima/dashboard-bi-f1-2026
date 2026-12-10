@@ -1,0 +1,24 @@
+id,name,fullName,type,direction,placeName,country,latitude,longitude,length,turns,totalRacesHeld
+melbourne,Albert Park,Albert Park Circuit,STREET,CLOCKWISE,Melbourne,Australia,-37.849722,144.968333,5.278,14,29
+monza,Monza,Autodromo Nazionale Monza,RACE,CLOCKWISE,Monza,Italy,45.620556,9.289444,5.793,11,76
+mexico-city,Hermanos Rodríguez,Autódromo Hermanos Rodríguez,RACE,CLOCKWISE,Mexico City,Mexico,19.404197,-99.088747,4.304,17,26
+interlagos,José Carlos Pace,Autódromo José Carlos Pace,RACE,ANTI_CLOCKWISE,São Paulo,Brazil,-23.701111,-46.697222,4.309,15,43
+baku,Baku,Baku City Circuit,STREET,ANTI_CLOCKWISE,Baku,Azerbaijan,40.3725,49.853333,6.003,20,10
+montreal,Gilles Villeneuve,Circuit Gilles Villeneuve,STREET,CLOCKWISE,Montreal,Canada,45.500578,-73.522461,4.361,14,45
+zandvoort,Zandvoort,Circuit Zandvoort,RACE,CLOCKWISE,Zandvoort,Netherlands,52.388819,4.540922,4.259,14,36
+catalunya,Catalunya,Circuit de Barcelona-Catalunya,RACE,CLOCKWISE,Montmeló,Spain,41.57,2.261111,4.657,14,36
+monaco,Monaco,Circuit de Monaco,STREET,CLOCKWISE,Monte Carlo,Monaco,43.734722,7.420556,3.337,19,72
+spa-francorchamps,Spa-Francorchamps,Circuit de Spa-Francorchamps,RACE,CLOCKWISE,Spa,Belgium,50.437222,5.971389,7.004,19,59
+austin,Americas,Circuit of the Americas,RACE,ANTI_CLOCKWISE,Austin,United States of America,30.132778,-97.641111,5.513,20,14
+madring,Madring,Circuito de Madring,STREET,CLOCKWISE,Madrid,Spain,40.465278,-3.615278,5.416,22,1
+hungaroring,Hungaroring,Hungaroring,RACE,CLOCKWISE,Budapest,Hungary,47.582222,19.251111,4.381,14,41
+las-vegas,Las Vegas,Las Vegas Street Circuit,STREET,ANTI_CLOCKWISE,Las Vegas,United States of America,36.175,-115.136389,6.201,17,4
+lusail,Lusail,Lusail International Circuit,RACE,CLOCKWISE,Lusail,Qatar,25.49,51.454167,5.419,16,5
+marina-bay,Marina Bay,Marina Bay Street Circuit,STREET,ANTI_CLOCKWISE,Singapore,Singapore,1.291531,103.86385,4.927,19,17
+miami,Miami,Miami International Autodrome,STREET,ANTI_CLOCKWISE,Miami Gardens,United States of America,25.958056,-80.238889,5.412,19,5
+spielberg,Red Bull Ring,Red Bull Ring,RACE,CLOCKWISE,Spielberg,Austria,47.219722,14.764722,4.326,10,40
+sepang,Sepang,Sepang International Circuit,RACE,CLOCKWISE,Sepang,Malaysia,2.760556,101.7375,5.543,15,20
+shanghai,Shanghai,Shanghai International Circuit,RACE,CLOCKWISE,Shanghai,China,31.338889,121.219722,5.451,16,19
+silverstone,Silverstone,Silverstone Circuit,RACE,CLOCKWISE,Silverstone,United Kingdom,52.078611,-1.016944,5.891,18,61
+suzuka,Suzuka,Suzuka Circuit,RACE,CLOCKWISE,Suzuka,Japan,34.843056,136.540556,5.807,18,36
+yas-marina,Yas Marina,Yas Marina Circuit,RACE,ANTI_CLOCKWISE,Abu Dhabi,United Arab Emirates,24.467222,54.603056,5.281,16,18
